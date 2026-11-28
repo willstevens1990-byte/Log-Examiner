@@ -1,0 +1,17 @@
+<![LOG[Starting scheduled update check.]LOG]!><time="22:55:01.124+000" date="11-27-2026" component="Scheduler" type="1" thread="1488" file="">
+[2026-11-27 22:55:02.087] [DEBUG] Loaded local update policy. Retry limit is 3.
+<![LOG[Update DEMO-104 is available for Demo Workstation.]LOG]!><time="22:55:03.250+000" date="11-27-2026" component="Catalog" type="1" thread="1488" file="">
+<![LOG[Download paused after a timeout. Retry scheduled for the next maintenance window.]LOG]!><time="22:56:10.520+000" date="11-27-2026" component="Downloader" type="2" thread="1512" file="">
+<![LOG[Resuming download for DEMO-104.]LOG]!><time="09:00:00.015+000" date="11-28-2026" component="Downloader" type="1" thread="1512" file="">
+[2026-11-28 09:00:01.090] [DEBUG] Found a partial download. Resuming at byte 1048576.
+<![LOG[Download finished. Package checksum verified.]LOG]!><time="09:00:12.497+000" date="11-28-2026" component="Downloader" type="1" thread="1512" file="">
+<![LOG[Installation failed because a demo process had the target file open.
+Update: DEMO-104
+File: C:\Demo\UpdateAgent\agent.dll
+Result: sharing violation
+Action: retry after the demo process exits.]LOG]!><time="09:00:20.301+000" date="11-28-2026" component="Installer" type="3" thread="1740" file="">
+[2026-11-28 09:00:20.402] [WARN] Retry 1 of 3 scheduled in 30 seconds.
+[2026-11-28 09:00:50.402] [DEBUG] File lock cleared. Starting retry.
+<![LOG[Update DEMO-104 installed successfully on retry.]LOG]!><time="09:01:04.202+000" date="11-28-2026" component="Installer" type="1" thread="1740" file="">
+<![LOG[Maintenance window closed. One update installed.]LOG]!><time="09:05:00.000+000" date="11-28-2026" component="Scheduler" type="1" thread="1488" file="">
+--- End of synthetic example log ---
