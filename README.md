@@ -10,7 +10,7 @@ Log Examiner 1.0 is a standalone Windows log viewer inspired by CMTrace. It open
 
 ## Download
 
-Download **Log Examiner.exe** from the [v1.0 release](../../releases/tag/v1.0) and double-click it. The app uses Windows Forms on .NET Framework and requires no installer.
+Download **Log Examiner.exe** from the [v1.0 release](../../releases/tag/V1.0) and double-click it. The app uses Windows Forms on .NET Framework and requires no installer.
 
 Choose **Open log** or drag a file onto the window. **Live refresh** reads new entries as they arrive. Turn off **Follow tail** to inspect an earlier entry while the log continues to update.
 
